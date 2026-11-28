@@ -1,3 +1,4 @@
+
 # Small Office Network – Cisco Packet Tracer
 
 ## Project Overview
@@ -22,7 +23,7 @@ Designed and configured a small office Local Area Network (LAN) using Cisco Pack
 - **Default Gateway:** `192.168.10.1`
 - **DHCP Pool:** `OFFICE-LAN`
 - **DNS Server:** `8.8.8.8`
-- **Excluded DHCP Range:** `192.168.10.1 – 192.168.10.9`
+- **Excluded DHCP Range:** `192.168.10.1 - 192.168.10.9`
 
 ## Implementation
 
