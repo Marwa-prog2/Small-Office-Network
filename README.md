@@ -1,4 +1,3 @@
-
 # Small Office Network – Cisco Packet Tracer
 
 ## Project Overview
