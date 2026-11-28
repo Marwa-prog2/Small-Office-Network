@@ -40,3 +40,6 @@ Designed and configured a small office local area network (LAN) using Cisco Pack
 - IPv4
 - DHCP
 - LAN Networking
+## Network Topology
+
+![Small Office Network Topology](topology.png)
